@@ -1,0 +1,88 @@
+import { Exercise } from './types';
+
+export const FULL_BODY_WORKOUT: Exercise[] = [
+  {
+    id: 'warmup',
+    order: 0,
+    name: 'Calentamiento rápido',
+    muscle: 'General',
+    series: 1,
+    reps: '5 min',
+    restSeconds: 0,
+  },
+  {
+    id: 'squats',
+    order: 1,
+    name: 'Sentadillas',
+    muscle: 'Piernas',
+    series: 3,
+    reps: '8-10',
+    restSeconds: 75, // default 60-90
+  },
+  {
+    id: 'bench-press',
+    order: 2,
+    name: 'Press de banca',
+    muscle: 'Pecho',
+    series: 3,
+    reps: '8-10',
+    restSeconds: 75,
+  },
+  {
+    id: 'row',
+    order: 3,
+    name: 'Remo o Jalón al pecho',
+    muscle: 'Espalda',
+    series: 3,
+    reps: '10-12',
+    restSeconds: 75,
+  },
+  {
+    id: 'shoulder-press',
+    order: 4,
+    name: 'Press militar sentado',
+    muscle: 'Hombros',
+    series: 3,
+    reps: '10-12',
+    restSeconds: 75,
+  },
+  {
+    id: 'biceps-curl',
+    order: 5,
+    name: 'Curl de bíceps',
+    muscle: 'Bíceps',
+    series: 3,
+    reps: '12-15',
+    restSeconds: 60,
+    isSupersetWith: 'triceps-extension',
+    supersetName: 'Superset Brazos',
+  },
+  {
+    id: 'triceps-extension',
+    order: 6,
+    name: 'Extensión de tríceps',
+    muscle: 'Tríceps',
+    series: 3,
+    reps: '12-15',
+    restSeconds: 60,
+    isSupersetWith: 'biceps-curl',
+    supersetName: 'Superset Brazos',
+  },
+  {
+    id: 'abs',
+    order: 7,
+    name: 'Crunch abdominal',
+    muscle: 'Abdominales',
+    series: 3,
+    reps: '15-20',
+    restSeconds: 60,
+  },
+];
+
+export const WARMUP_SUGGESTIONS = [
+  'Rotación de cuello - 10 repeticiones cada lado',
+  'Rotación de hombros - 10 repeticiones cada dirección',
+  'Círculos de brazos - 10 repeticiones',
+  'Flexión lateral de tronco - 10 repeticiones cada lado',
+  'Rotación de cadera - 10 repeticiones cada lado',
+];
